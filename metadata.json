@@ -1,0 +1,6 @@
+{
+  "name": "LexaAi",
+  "description": "Голосовой ИИ-помощник для общения и кода с дружелюбным и профессиональным режимами и 9 темами оформления.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

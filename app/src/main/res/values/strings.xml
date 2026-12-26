@@ -1,0 +1,90 @@
+<resources>
+    <string name="app_name">LexaAi</string>
+
+    <!-- Navigation & Actions -->
+    <string name="cd_open_menu">Открыть меню чатов</string>
+    <string name="cd_open_settings">Настройки и темы</string>
+    <string name="cd_new_chat">Новый чат</string>
+    <string name="cd_send_message">Отправить сообщение</string>
+    <string name="cd_stop_generation">Остановить генерацию</string>
+    <string name="cd_voice_input">Голосовой ввод</string>
+    <string name="cd_stop_listening">Остановить запись голоса</string>
+    <string name="cd_speak_message">Озвучить ответ</string>
+    <string name="cd_stop_speaking">Остановить озвучку</string>
+    <string name="cd_copy_message">Копировать сообщение</string>
+    <string name="cd_copy_code">Копировать код</string>
+    <string name="cd_delete_chat">Удалить чат</string>
+    <string name="cd_lexa_avatar">Аватар LexaAi</string>
+    <string name="cd_retry">Повторить запрос</string>
+
+    <!-- Welcome & Empty State -->
+    <string name="welcome_title">Привет! Я LexaAi</string>
+    <string name="welcome_subtitle_friendly">Твой тёплый и сообразительный напарник. Помогу с кодом, разберу ошибки или просто пообщаемся голосом!</string>
+    <string name="welcome_subtitle_pro">Инженерный ИИ-ассистент. Чёткий код, архитектура, отладка и точные ответы без лишней воды.</string>
+    <string name="quick_prompt_kotlin">Напиши код на Kotlin</string>
+    <string name="quick_prompt_kotlin_full">Напиши чистый пример корутины с StateFlow на Kotlin для Android и кратко объясни его.</string>
+    <string name="quick_prompt_debug">Помоги найти баг</string>
+    <string name="quick_prompt_debug_full">Как системно искать утечки памяти и падения NullPointerException в Kotlin-приложении?</string>
+    <string name="quick_prompt_python">Скрипт на Python</string>
+    <string name="quick_prompt_python_full">Напиши компактный скрипт на Python для сортировки файлов в папке по расширению.</string>
+    <string name="quick_prompt_chat">Поговори со мной</string>
+    <string name="quick_prompt_chat_full">Привет, LexaAi! Расскажи о себе в двух предложениях и предложи интересную тему для разговора.</string>
+
+    <!-- Personas -->
+    <string name="persona_section_title">Характер LexaAi</string>
+    <string name="persona_friendly">Дружелюбный</string>
+    <string name="persona_friendly_desc">Тёплый тон, поддержка, понятные примеры</string>
+    <string name="persona_professional">Профессиональный</string>
+    <string name="persona_professional_desc">Строго по делу, точность, лучшие практики</string>
+
+    <!-- Themes -->
+    <string name="themes_section_title">Тема оформления (9)</string>
+    <string name="theme_red">Красная</string>
+    <string name="theme_purple">Фиолетовая</string>
+    <string name="theme_orange">Оранжевая</string>
+    <string name="theme_yellow">Желтая</string>
+    <string name="theme_green">Зеленая</string>
+    <string name="theme_cyan">Голубая</string>
+    <string name="theme_blue">Синяя</string>
+    <string name="theme_black">Черная</string>
+    <string name="theme_multicolor">Разноцветная</string>
+    <string name="theme_dark_mode">Тёмный режим</string>
+    <string name="theme_black_always_dark">Тема «Черная» всегда использует OLED-тёмный фон</string>
+    <string name="active_theme_pill">Тема: %1$s · выбрать из 9</string>
+
+    <!-- Voice & Audio -->
+    <string name="voice_section_title">Голос и озвучка</string>
+    <string name="auto_speak_title">Озвучивать ответы автоматически</string>
+    <string name="auto_speak_desc">LexaAi будет читать вслух каждый новый ответ</string>
+    <string name="speech_speed_title">Скорость речи</string>
+    <string name="test_voice_button">Проверить голос</string>
+    <string name="test_voice_sample">Привет! Я LexaAi. Готов писать код и общаться с тобой на русском языке.</string>
+    <string name="listening_status">Слушаю вас…</string>
+    <string name="speaking_status">LexaAi говорит…</string>
+    <string name="thinking_status">Думаю…</string>
+    <string name="stop_label">Стоп</string>
+    <string name="mic_permission_denied">Нужен доступ к микрофону для голосового ввода. Разрешите его в настройках приложения.</string>
+    <string name="speech_unavailable">Распознавание речи недоступно на этом устройстве.</string>
+    <string name="tts_unavailable">Озвучка речи пока инициализируется или недоступна на устройстве.</string>
+
+    <!-- Composer & Feedback -->
+    <string name="input_placeholder">Спроси о коде или скажи что-нибудь…</string>
+    <string name="copied_code">Код скопирован</string>
+    <string name="copied_message">Сообщение скопировано</string>
+    <string name="copy_label">Копировать</string>
+    <string name="copied_label">Скопировано</string>
+    <string name="speak_label">Озвучить</string>
+    <string name="retry_label">Повторить</string>
+    <string name="default_chat_title">Новый диалог</string>
+    <string name="drawer_history_title">История чатов</string>
+    <string name="drawer_no_chats">Пока нет сохранённых диалогов</string>
+    <string name="drawer_brand_tagline">Код · Голос · Интеллект</string>
+    <string name="settings_title">Параметры LexaAi</string>
+    <string name="error_empty_response">Модель вернула пустой ответ. Попробуйте переформулировать запрос.</string>
+    <string name="error_timeout">Превышено время ожидания ответа. Проверьте сеть и попробуйте снова.</string>
+    <string name="error_generic">Не удалось получить ответ от ИИ.</string>
+    <string name="error_speech_generic">Не удалось распознать речь. Попробуйте ещё раз.</string>
+    <string name="error_speech_no_match">Речь не распознана. Говорите чуть ближе к микрофону.</string>
+    <string name="error_speech_network">Ошибка сети при распознавании речи.</string>
+    <string name="code_spoken_placeholder">далее приведён фрагмент кода.</string>
+</resources>
